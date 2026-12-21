@@ -1445,7 +1445,7 @@ sdist = { url = "https://files.pythonhosted.org/packages/11/8c/5a03b7c28670dd355
 
 [[package]]
 name = "openshift-python-wrapper"
-version = "11.0.156"
+version = "11.0.157"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "authlib" },
@@ -1465,7 +1465,7 @@ dependencies = [
     { name = "timeout-sampler" },
     { name = "xmltodict" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fd/39/bd2615a86a9ce6571884781edafe346db02dd8fa6263a160c806406de838/openshift_python_wrapper-11.0.156.tar.gz", hash = "sha256:f26c727fda3770a739833e3056a9108c7efd7c6a6558c6404080d596d001bfd6", size = 8293652, upload-time = "2026-12-09T09:01:47.033Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/11/3a/d7a00a3ff19a6ae3ab074b6e52b0a252bd7d248b888b4ca1257c32fe162b/openshift_python_wrapper-11.0.157.tar.gz", hash = "sha256:d2df947227dfe0274bbb3306bad09d4d6bc24c2904dd336d8d788290eee76822", size = 8293615, upload-time = "2026-12-11T17:16:16.04Z" }
 
 [[package]]
 name = "openshift-python-wrapper-data-collector"
